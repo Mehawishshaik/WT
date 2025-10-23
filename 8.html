@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Change Text and Style</title>
+<link rel="stylesheet" href="8.css">
+</head>
+<body>
+  <p id="text">This is the original paragraph text.</p>
+  <button onclick="changeText()">Click to Change</button>
+
+  <script>
+    function changeText() {
+      const para = document.getElementById("text");
+      para.innerHTML = "The text and style have been changed!";
+      para.classList.toggle("changed");
+    }
+  </script>
+</body>
+</html>

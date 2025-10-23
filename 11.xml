@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<students xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="students.xsd">
+
+  <student>
+    <name>Rahul Sharma</name>
+    <rollno>101</rollno>
+    <marks>88</marks>
+  </student>
+
+  <student>
+    <name>Priya Verma</name>
+    <rollno>102</rollno>
+    <marks>93</marks>
+  </student>
+
+</students>

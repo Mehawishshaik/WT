@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Signup Form</title>
+<style>
+  form { width: 350px; margin: 100px auto; padding: 20px; border: 1px solid #ccc; border-radius: 10px; }
+  input { width: 100%; padding: 10px; margin: 5px 0; }
+  button { width: 100%; padding: 10px; }
+</style>
+</head>
+<body>
+
+<form onsubmit="return validateSignup()">
+  <h3>Signup</h3>
+  <input type="text" id="name" placeholder="Full Name">
+  <input type="email" id="email" placeholder="Email">
+  <input type="password" id="password" placeholder="Password">
+  <input type="password" id="confirm" placeholder="Confirm Password">
+  <button type="submit">Register</button>
+</form>
+
+<script>
+function validateSignup() {
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const pass = document.getElementById("password").value.trim();
+  const confirm = document.getElementById("confirm").value.trim();
+  
+  const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+  if (!name || !email || !pass || !confirm) {
+    alert("All fields are required!");
+    return false;
+  }
+  if (!email.match(emailPattern)) {
+    alert("Invalid email format!");
+    return false;
+  }
+  if (pass.length < 6) {
+    alert("Password must be at least 6 characters long.");
+    return false;
+  }
+  if (pass !== confirm) {
+    alert("Passwords do not match!");
+    return false;
+  }
+
+  alert("Signup successful!");
+  return true;
+}
+</script>
+
+</body>
+</html>

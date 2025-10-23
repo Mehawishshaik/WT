@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Show/Hide Password</title>
+<style>
+  .container { width: 300px; margin: 100px auto; }
+  input { width: 100%; padding: 10px; margin: 5px 0; }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h3>Login</h3>
+  <input type="password" id="password" placeholder="Enter Password">
+  <input type="checkbox" id="toggle" onclick="togglePassword()"> Show Password
+</div>
+
+<script>
+function togglePassword() {
+  const pass = document.getElementById("password");
+  pass.type = pass.type === "password" ? "text" : "password";
+}
+</script>
+
+</body>
+</html>

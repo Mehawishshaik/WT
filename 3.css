@@ -1,0 +1,38 @@
+body {
+    grid-template-areas:
+      "header header"
+      "sidebar main"
+      "footer footer";
+    height: 100vh;
+    display: grid;
+    grid-template-rows: 60px 1fr 40px;
+    grid-template-columns: 200px 1fr;
+  }
+
+  header {
+    grid-area: header;
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    line-height: 60px;
+  }
+
+  aside {
+    grid-area: sidebar;
+    background-color: #2f3542;
+    color: white;
+    padding: 20px;
+  }
+
+  main {
+    grid-area: main;
+    padding: 20px;
+  }
+
+  footer {
+    grid-area: footer;
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    line-height: 40px;
+  }

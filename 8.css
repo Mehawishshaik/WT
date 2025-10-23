@@ -1,0 +1,12 @@
+p {
+    font-size: 18px;
+    color: black;
+  }
+  .changed {
+    color: darkblue;
+    font-weight: bold;
+    font-style: italic;
+    background-color: #e0f7fa;
+    padding: 10px;
+    border-radius: 5px;
+  }

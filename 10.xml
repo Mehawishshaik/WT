@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE bookstore SYSTEM "10.dtd">
+<bookstore>
+  <book>
+    <title>HTML Basics</title>
+    <author>John Doe</author>
+    <price>299</price>
+  </book>
+  <book>
+    <title>Learning CSS</title>
+    <author>Jane Smith</author>
+    <price>399</price>
+  </book>
+</bookstore>
+
